@@ -4,6 +4,7 @@ Started at login by the platform service launcher (Windows Startup VBS,
 macOS LaunchAgent, or `dashboard_ctl.py start`). Never prints to a console.
 """
 
+import json
 import os
 import socket
 import sys
@@ -14,7 +15,22 @@ from pathlib import Path
 
 import paths
 
-PORT = 10000
+
+def _port():
+    override = os.environ.get("DRAMA_DISCOVERY_PORT")
+    if override:
+        try:
+            return int(override)
+        except ValueError:
+            pass
+    try:
+        meta = json.loads(paths.META.read_text(encoding="utf-8"))
+        return int(meta.get("service_port") or 10000)
+    except Exception:
+        return 10000
+
+
+PORT = _port()
 ROOT = paths.DASHBOARD
 LOG = paths.log_path()
 
