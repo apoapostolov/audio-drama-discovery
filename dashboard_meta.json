@@ -1,0 +1,12 @@
+{
+  "service_url": "http://127.0.0.1:10000/",
+  "service_port": 10000,
+  "automation_name": "Weekly refresh",
+  "schedule": "Sundays at 09:00",
+  "timezone": "Europe/Kiev",
+  "next_run_at": "2027-01-03T07:00:00.000Z",
+  "last_run_at": "2026-12-27T07:02:00Z",
+  "last_run_status": "weekly scan complete, 11 shows",
+  "last_scan": "weekly scan, 21 to 27 Dec 2026",
+  "notes": "Rank by audience momentum first, traction second. Creator posts score zero. Unverified ratings and charts stay null."
+}

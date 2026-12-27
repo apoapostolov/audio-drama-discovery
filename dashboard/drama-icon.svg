@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Drama / Discovery">
+  <defs>
+    <radialGradient id="icon-bg" cx="28%" cy="18%" r="96%">
+      <stop offset="0" stop-color="#2C2115"/>
+      <stop offset="1" stop-color="#12110F"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#icon-bg)"/>
+  <circle cx="232" cy="232" r="104" fill="none" stroke="#E3A857" stroke-width="26"/>
+  <path d="M316 316 L404 404" stroke="#E3A857" stroke-width="34" stroke-linecap="round"/>
+  <path d="M200 168 L294 232 L200 296 Z" fill="#F4F0E8" stroke="#F4F0E8" stroke-width="10" stroke-linejoin="round"/>
+</svg>

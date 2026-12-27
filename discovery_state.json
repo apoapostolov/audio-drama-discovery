@@ -1,0 +1,1169 @@
+{
+  "last_run": "2026-12-27",
+  "window": "weekly scan, 21 to 27 Dec 2026",
+  "shows": {
+    "silent key": {
+      "feed_url": "https://feeds.acast.com/public/shows/silent-key",
+      "title_aliases": [
+        "Silent Key"
+      ],
+      "first_seen": "2026-12-20",
+      "first_published": "2026-10-29",
+      "status": "surfaced",
+      "fit": "both",
+      "hook": "Ham radio operator works her father's taped broadcasts; the signals carry monsters and death.",
+      "traction": 12,
+      "band": "emerging cult favourite",
+      "evidence": [
+        {
+          "title": "Has anyone been listening to Silent Key?",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1yjp3u0/has_anyone_been_listening_to_silent_key/",
+          "score": 71,
+          "signal": "independent recommendation, world-building discussion"
+        },
+        {
+          "title": "Silent Key Episode 7 is Out!",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1yoylp2/silent_key_episode_7_is_out/",
+          "score": 59,
+          "signal": "creator post 0; independent episode discussion and Chambers theory in comments"
+        },
+        {
+          "title": "Looking for some bone chilling horror podcasts",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1ye6a2g/looking_for_some_bone_chilling_horror_podcasts/",
+          "score": 2,
+          "signal": "independent recommendation in comments"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-12-20",
+          "threads": 4,
+          "independent_recs": 6,
+          "rec_upvotes": [
+            69,
+            28,
+            20,
+            20,
+            9,
+            7
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": true,
+          "release_regular": true,
+          "professional_review": false
+        },
+        {
+          "date": "2026-12-27",
+          "threads": 5,
+          "independent_recs": 6,
+          "rec_upvotes": [
+            71,
+            9,
+            9,
+            7,
+            2,
+            2
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": true,
+          "release_regular": true,
+          "professional_review": false
+        }
+      ],
+      "metadata": {
+        "title": "Silent Key",
+        "site": "https://silentkeypodcast.com",
+        "author": "ARC Productions",
+        "owner": "ARC Productions",
+        "genre": "Fiction / Drama / Science Fiction",
+        "show_type": "serial",
+        "language": "en",
+        "keywords": "audio drama, horror, ham radio, mystery, fiction podcast",
+        "image": "https://assets.pippa.io/users/6ab952fec974afb154b3bb0d/pre-show-covers/1792196379200-1532ff5d-0482-4efd-abf3-349f054da9c3.jpeg",
+        "summary": "When Lena Allan's estranged father dies under mysterious circumstances, she returns to the remote Atlantic island where she grew up. Lena discovers that her father's radio picks up signals it shouldn't: chilling frequencies that carry stories of monsters, madness, and death. Working through her father's archive of taped broadcasts one horror at a time, Lena starts to piece together what he was investigating and what it cost him. Silent Key is a new horror audio drama from ARC Productions. New episodes every Thursday. Follow Silent Key on Apple Podcasts and Spotify so you never miss one. Ad-free episodes and bonus content on Patreon: patreon.com/HereWeArc Follow @herewearc on Instagram and Facebook. Headphones on. Lights off. Hosted on Acast. See acast.com/privacy for more information.",
+        "episodes": 7,
+        "bonus_items": 3,
+        "latest_episode": {
+          "title": "A Holiday Message from Silent Key",
+          "published": "Thu, 24 Dec 2026 18:07:16 GMT",
+          "type": "bonus",
+          "season": "1",
+          "number": null
+        },
+        "pacing": {
+          "status": "steady",
+          "cadence": "every thursday",
+          "median_gap": 7.0,
+          "recent_gap": 7,
+          "days_since": 8,
+          "latest_full": "2026-12-18",
+          "signals": []
+        },
+        "patreon": "https://www.patreon.com/HereWeArc",
+        "fetched_at": "2026-12-27 07:07 UTC",
+        "cover_local": "covers/silent-key.jpg"
+      },
+      "links": {
+        "apple_podcasts": "https://podcasts.apple.com/us/podcast/silent-key/id6823868130",
+        "spotify": "https://open.spotify.com/show/5vxw4RWo0a0QZluunxM1V9",
+        "sources": {
+          "apple_podcasts": "iTunes Search API (feed URL match)",
+          "spotify": "Spotify search (title + publisher match)"
+        },
+        "discovered_at": "2026-12-22"
+      }
+    },
+    "midnight radio": {
+      "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/b86ad516-baad-4e99-9b99-b4de011c14eb/268bd2bd-17f6-4561-9992-b4de011c1902/podcast.rss",
+      "title_aliases": [
+        "Midnight Radio"
+      ],
+      "first_seen": "2026-12-20",
+      "first_published": "2026-10-22",
+      "status": "surfaced",
+      "fit": "mystery box",
+      "hook": "Ethan Hawke hosts a late-night call-in show where static hides signals from a lost space mission.",
+      "traction": 12,
+      "band": "emerging cult favourite",
+      "evidence": [
+        {
+          "title": "Midnight Radio is exceptionally good. Any other horror that is also fun?",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1yiwjlm/midnight_radio_is_exceptionally_good_any_other/",
+          "score": 135,
+          "signal": "independent recommendation, world-building discussion"
+        },
+        {
+          "title": "Midnight Radio is fantastic!",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1y3d9rh/midnight_radio_is_fantastic/",
+          "score": 133,
+          "signal": "independent recommendation"
+        },
+        {
+          "title": "Looking for new audio dramas",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1ytpl5v/looking_for_new_audio_dramas/",
+          "score": 17,
+          "signal": "six independent recommendations in comments"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-12-20",
+          "threads": 5,
+          "independent_recs": 7,
+          "rec_upvotes": [
+            135,
+            133,
+            28,
+            20,
+            8,
+            7,
+            3
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": true,
+          "release_regular": true,
+          "professional_review": false
+        },
+        {
+          "date": "2026-12-27",
+          "threads": 6,
+          "independent_recs": 13,
+          "rec_upvotes": [
+            135,
+            133,
+            17,
+            9,
+            8,
+            7,
+            3,
+            2,
+            2
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": true,
+          "release_regular": true,
+          "professional_review": false
+        }
+      ],
+      "metadata": {
+        "title": "Midnight Radio",
+        "site": "https://iheart.com/",
+        "author": "iHeartPodcasts",
+        "owner": "iHeartPodcasts",
+        "genre": "Fiction / Drama / Science Fiction",
+        "show_type": "episodic",
+        "language": "en-US",
+        "keywords": "",
+        "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/b86ad516-baad-4e99-9b99-b4de011c14eb/image.jpg?t=1791566074&size=Large",
+        "summary": "Starring five-time Academy Award®-nominee Ethan Hawke as “The Radio Man,” MIDNIGHT RADIO is a new, fantastical horror podcast. Created and written by Scott Derrickson & C. Robert Cargill and produced by Under The Influence Productions, Crooked Highway and Mickey Schiff in collaboration with iHeartPodcasts. Told in real-time through the lens of a cult-favorite late-night AM radio show, the series follows a host (played by Ethan) whose eerie, conspiracy-themed call-in program takes a chilling turn. One night, he receives a call from a man claiming to be part of a secret U.S. space mission lost to history—just the first thread in a sprawling web of government cover-ups, interdimensional breaches, and psychological warfare. As the broadcast unfolds, strange signals hidden in the radio static reveal themselves. With each episode building on the last, one question grows more urgent—who, or what, is really on the other end of the line? And what do they want?",
+        "episodes": 9,
+        "bonus_items": 3,
+        "latest_episode": {
+          "title": "The Sheriff",
+          "published": "Thu, 24 Dec 2026 08:01:00 +0000",
+          "type": "full",
+          "season": "1",
+          "number": "9"
+        },
+        "pacing": {
+          "status": "steady",
+          "cadence": null,
+          "median_gap": 7.0,
+          "recent_gap": 7,
+          "days_since": 2,
+          "latest_full": "2026-12-24",
+          "signals": []
+        },
+        "patreon": null,
+        "fetched_at": "2026-12-27 07:07 UTC",
+        "cover_local": "covers/midnight-radio.jpg"
+      },
+      "links": {
+        "apple_podcasts": "https://podcasts.apple.com/us/podcast/midnight-radio/id6821125433",
+        "spotify": "https://open.spotify.com/show/06cMxekkp9lkpFL1k2hc8A",
+        "sources": {
+          "apple_podcasts": "iTunes Search API (feed URL match)",
+          "spotify": "Spotify search (title + publisher match)"
+        },
+        "discovered_at": "2026-12-22"
+      }
+    },
+    "90 degrees south": {
+      "feed_url": "https://anchor.fm/s/fd9adcbc/podcast/rss",
+      "title_aliases": [
+        "90 Degrees South"
+      ],
+      "first_seen": "2026-12-20",
+      "first_published": "2021-06-06",
+      "status": "watch",
+      "fit": "both",
+      "hook": "A deputy marshal investigates the first murder on record at Amundsen-Scott station.",
+      "traction": 0,
+      "band": "obscure by traction, established by age",
+      "evidence": [
+        {
+          "title": "Shows like Kingfalls AM?",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1yke694/shows_like_kingfalls_am/",
+          "score": 55,
+          "signal": "independent recommendation plus corroboration in comments"
+        },
+        {
+          "title": "Podchaser listing",
+          "url": "https://www.podchaser.com/podcasts/90-degrees-south-1909298",
+          "score": null,
+          "signal": "23 public ratings, first episode June 2021"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-12-20",
+          "threads": 1,
+          "independent_recs": 1,
+          "rec_upvotes": [
+            55
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": false,
+          "release_regular": null,
+          "professional_review": false
+        },
+        {
+          "date": "2026-12-27",
+          "threads": 1,
+          "independent_recs": 2,
+          "rec_upvotes": [
+            14,
+            6
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": false,
+          "release_regular": null,
+          "professional_review": false
+        }
+      ],
+      "metadata": {
+        "title": "90 Degrees South",
+        "site": "http://90degreespodcast.com",
+        "author": "BMB Productions LLC - Antarctica Audio Drama",
+        "owner": "BMB Productions LLC - Antarctica Audio Drama",
+        "genre": "Fiction / Science Fiction",
+        "show_type": "episodic",
+        "language": "en-us",
+        "keywords": "",
+        "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42447847/42447847-1758224385923-82105d490710b.jpg",
+        "summary": "What begins as an investigation into the first documented murder on Antarctica and the South Pole's Amundsen-Scott-Research Station; has unearthed far more than scientific inquiry. From clandestine government experiments to whispered tales of the supernatural, this frozen expanse holds secrets that defy explanation.From the bottom of the Earth, Supervisory Deputy Marshal Bass Marlow continues to uncover the truth behind the rumors and legends that shroud this remote and unforgiving land. (Audio drama podcast, Antarctica ,podcast, South Pole research station, Polar exploration story)",
+        "episodes": 76,
+        "bonus_items": 10,
+        "latest_episode": {
+          "title": "BONUS CONTENT: Something About the Ice: Episode 8",
+          "published": "Mon, 21 Sep 2026 16:12:49 GMT",
+          "type": "bonus",
+          "season": null,
+          "number": null
+        },
+        "pacing": {
+          "status": "lapsed",
+          "cadence": null,
+          "median_gap": 14,
+          "recent_gap": 14,
+          "days_since": 172,
+          "latest_full": "2026-07-08",
+          "signals": [
+            {
+              "kind": "context",
+              "word": "season finale",
+              "quote": "game begin to unfold. In this feature-length season finale, hope and uncertainty collide as the future of Antarctica—and perhaps the world itself—changes forever."
+            }
+          ]
+        },
+        "patreon": "https://www.patreon.com/90degreespodcast",
+        "fetched_at": "2026-12-27 07:07 UTC",
+        "cover_local": "covers/90-degrees-south.jpg"
+      },
+      "links": {
+        "apple_podcasts": "https://podcasts.apple.com/us/podcast/90-degrees-south/id1571002086",
+        "spotify": "https://open.spotify.com/show/3Gvhlm7TxlNQPLFdSMtIyI",
+        "sources": {
+          "apple_podcasts": "iTunes Search API (feed URL match)",
+          "spotify": "Spotify search (title + publisher match)"
+        },
+        "discovered_at": "2026-12-22"
+      }
+    },
+    "passenger list": {
+      "feed_url": "https://feed.passengerlist.org/",
+      "title_aliases": [
+        "Passenger List"
+      ],
+      "first_seen": "2026-12-20",
+      "first_published": null,
+      "status": "watch",
+      "fit": "mystery box",
+      "hook": "Flight 702 vanishes; a student follows the passengers' voicemails to find her twin.",
+      "traction": 0,
+      "band": "obscure by traction",
+      "evidence": [
+        {
+          "title": "Need suggestions based on my top 5",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1yljymd/need_suggestions_based_on_my_top_5/",
+          "score": 96,
+          "signal": "two independent recommendations in comments"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-12-20",
+          "threads": 1,
+          "independent_recs": 2,
+          "rec_upvotes": [],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": false,
+          "release_regular": null,
+          "professional_review": false
+        },
+        {
+          "date": "2026-12-27",
+          "threads": 1,
+          "independent_recs": 1,
+          "rec_upvotes": [
+            3
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": false,
+          "release_regular": null,
+          "professional_review": false
+        }
+      ],
+      "metadata": {
+        "title": "Passenger List",
+        "site": "https://www.passengerlist.org",
+        "author": "Passenger List and Radiotopia",
+        "owner": "Passenger List and Radiotopia",
+        "genre": "Fiction / Drama",
+        "show_type": "serial",
+        "language": "en",
+        "keywords": "",
+        "image": "https://f.prxu.org/232/images/0f256e13-b224-4ee1-a020-a9731d09bdcb/Passenger_List_with_black_pennant.png",
+        "summary": "Atlantic Flight 702 has disappeared mid-flight between London and New York with 256 passengers on board. Kaitlin Le (Kelly Marie Tran), a college student whose twin brother vanished with the flight, is determined to uncover the truth. Passenger List is a mystery thriller podcast from PRX’s Radiotopia.",
+        "episodes": 23,
+        "bonus_items": 5,
+        "latest_episode": {
+          "title": "Light Box, from sound designer Mark Henry Phillips",
+          "published": "Thu, 17 Sep 2026 07:00:00 -0000",
+          "type": "full",
+          "season": null,
+          "number": null
+        },
+        "pacing": {
+          "status": "lapsed",
+          "cadence": null,
+          "median_gap": 7.0,
+          "recent_gap": 559,
+          "days_since": 101,
+          "latest_full": "2026-09-17",
+          "signals": []
+        },
+        "patreon": null,
+        "fetched_at": "2026-12-27 07:07 UTC",
+        "cover_local": "covers/passenger-list.jpg"
+      },
+      "links": {
+        "apple_podcasts": "https://podcasts.apple.com/us/podcast/passenger-list/id1472392291",
+        "spotify": "https://open.spotify.com/show/2TevVBfS0JReKn1MMeNkv2",
+        "sources": {
+          "apple_podcasts": "iTunes Search API (feed URL match)",
+          "spotify": "Spotify search (title + publisher match)"
+        },
+        "discovered_at": "2026-12-22"
+      }
+    },
+    "red valley": {
+      "feed_url": "https://rss.art19.com/red-valley",
+      "title_aliases": [
+        "Red Valley"
+      ],
+      "first_seen": "2026-12-20",
+      "first_published": null,
+      "status": "watch",
+      "fit": "both",
+      "hook": "Experimental science mystery; final season starts 20 Dec 2026.",
+      "traction": 2,
+      "band": "obscure by traction",
+      "evidence": [
+        {
+          "title": "Audio drama hangover",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1ync4br/audio_drama_hangover/",
+          "score": 28,
+          "signal": "independent recommendation in comments"
+        },
+        {
+          "title": "The End listing",
+          "url": "https://www.theend.fyi/shows/red-valley",
+          "score": null,
+          "signal": "final season start, directory listing only"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-12-20",
+          "threads": 1,
+          "independent_recs": 1,
+          "rec_upvotes": [
+            28
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": false,
+          "release_regular": null,
+          "professional_review": false
+        },
+        {
+          "date": "2026-12-27",
+          "threads": 2,
+          "independent_recs": 2,
+          "rec_upvotes": [
+            8,
+            1
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": false,
+          "release_regular": true,
+          "professional_review": false
+        }
+      ],
+      "metadata": {
+        "title": "Red Valley",
+        "site": "https://art19.com/shows/red-valley",
+        "author": "Kontinue Productions",
+        "owner": "Kontinue Productions",
+        "genre": "Fiction / Science Fiction",
+        "show_type": "serial",
+        "language": "en",
+        "keywords": "",
+        "image": "https://content.production.cdn.art19.com/images/ee/61/ba/73/ee61ba73-bfc1-4c1b-807a-060ec2e42095/777a806a8b9ed76e95a36060428f98c773a47c88f3a5a6b4a7ba223e09267aa52d1a71aebe8b9e002269abf8f361e6a30dfc32f538b366bbd20f81527dd6c283.jpeg",
+        "summary": "A mystery drama about the limits of experimental science, confronting your own past, present & future, & trying to remember the level select cheat from Sonic 2.",
+        "episodes": 26,
+        "bonus_items": 27,
+        "latest_episode": {
+          "title": "S5E1: None Shall Sleep",
+          "published": "Sun, 20 Dec 2026 08:00:00 -0000",
+          "type": "full",
+          "season": "5",
+          "number": "1"
+        },
+        "pacing": {
+          "status": "steady",
+          "cadence": null,
+          "median_gap": 14,
+          "recent_gap": 679,
+          "days_since": 6,
+          "latest_full": "2026-12-20",
+          "signals": []
+        },
+        "patreon": "https://www.patreon.com/RedValleyPod",
+        "fetched_at": "2026-12-27 07:07 UTC",
+        "cover_local": "covers/red-valley.jpg"
+      },
+      "links": {
+        "apple_podcasts": "https://podcasts.apple.com/us/podcast/red-valley/id1502771083",
+        "spotify": "https://open.spotify.com/show/41qEAYrzLkA6IgOePDpWSL",
+        "sources": {
+          "apple_podcasts": "iTunes Search API (feed URL match)",
+          "spotify": "Spotify search (title + publisher match)"
+        },
+        "discovered_at": "2026-12-22"
+      }
+    },
+    "cold shift": {
+      "feed_url": "https://feeds.buzzsprout.com/2618284.rss",
+      "title_aliases": [
+        "Cold Shift"
+      ],
+      "first_seen": "2026-12-20",
+      "first_published": "2026-08-30",
+      "status": "surfaced",
+      "fit": "both",
+      "hook": "Optimistic facility manager at an Antarctic anomaly station; coffee, disappearances and doors that lead somewhere else.",
+      "traction": 6,
+      "band": "emerging",
+      "evidence": [
+        {
+          "title": "What audio drama hooked you so hard you couldnt stop listening?",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1yhticp/what_audio_drama_hooked_you_so_hard_you_couldnt/",
+          "score": 5,
+          "signal": "independent recommendations in comments"
+        },
+        {
+          "title": "Midnight Radio is exceptionally good. Any other horror that is also fun?",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1yiwjlm/midnight_radio_is_exceptionally_good_any_other/",
+          "score": 5,
+          "signal": "independent recommendations in comments"
+        },
+        {
+          "title": "Unknown audio dramas that go hard but didnt get noticed???",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1y74i6l/unknown_audio_dramas_that_go_hard_but_didnt_get/",
+          "score": 3,
+          "signal": "independent recommendation in comments"
+        },
+        {
+          "title": "Apple Podcasts listing",
+          "url": "https://podcasts.apple.com/us/podcast/cold-shift/id1896715654",
+          "score": null,
+          "signal": "18 public ratings, 4.7/5; verified"
+        },
+        {
+          "title": "Podstatus chart listing",
+          "url": "https://podstatus.com/podcasts/cold-shift-1373680",
+          "score": null,
+          "signal": "US Science Fiction chart #108 on 20 Dec 2026, one country only"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-12-20",
+          "threads": 3,
+          "independent_recs": 5,
+          "rec_upvotes": [
+            5,
+            5,
+            3,
+            2,
+            2
+          ],
+          "public_ratings": 18,
+          "rating_source": "Apple Podcasts",
+          "chart_countries": 1,
+          "mechanics_discussion": false,
+          "release_regular": true,
+          "professional_review": false
+        },
+        {
+          "date": "2026-12-27",
+          "threads": 3,
+          "independent_recs": 7,
+          "rec_upvotes": [
+            5,
+            5,
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          "public_ratings": 20,
+          "rating_source": "Apple Podcasts",
+          "chart_countries": null,
+          "mechanics_discussion": false,
+          "release_regular": true,
+          "professional_review": false
+        }
+      ],
+      "metadata": {
+        "title": "Cold Shift",
+        "site": "https://coldshiftpod.com/",
+        "author": "Jaran",
+        "owner": "Jaran",
+        "genre": "Fiction / Science Fiction / Drama",
+        "show_type": "episodic",
+        "language": "en",
+        "keywords": "Scifi, horror, strange, mystery, cold, comfy",
+        "image": "https://storage.buzzsprout.com/3cozbjz9lzzudvnxiof8tqspylki?.jpg",
+        "summary": "Cold Shift is a cozy cosmic horror audio drama told through the recordings of Jaran, the rather optimistic facility manager at the Deep Earth Anomaly Department, a remote research station in East Antarctica. Life at the facility is good. The coffee is warm, the company is pleasant, and there’s always something interesting going on. People disappear. Strange entities wander the corridors. Doors lead to places they shouldn’t. And the more Jaran tries to make sense of his surroundings, the less sense anything seems to make. What was the facility originally built to study? What lies behind its many peculiarities? And how much does Jaran really know about the place he calls home? After all, every workplace has its challenges. Stay warm.",
+        "episodes": 30,
+        "bonus_items": 3,
+        "latest_episode": {
+          "title": "ep30.2 - SOURCE UNKNOWN II",
+          "published": "Fri, 18 Dec 2026 11:00:00 -0200",
+          "type": "bonus",
+          "season": "1",
+          "number": "30"
+        },
+        "pacing": {
+          "status": "slipping",
+          "cadence": null,
+          "median_gap": 7,
+          "recent_gap": 7,
+          "days_since": 20,
+          "latest_full": "2026-12-06",
+          "signals": [
+            {
+              "kind": "context",
+              "word": "season finale",
+              "quote": "Earth Anomaly Department here In Cold Shift's season finale, an invention births another, revealing a grim reality."
+            }
+          ]
+        },
+        "patreon": null,
+        "fetched_at": "2026-12-27 07:07 UTC",
+        "cover_local": "covers/cold-shift.jpg"
+      },
+      "links": {
+        "apple_podcasts": "https://podcasts.apple.com/us/podcast/cold-shift/id1896715654",
+        "spotify": "https://open.spotify.com/show/033hPJHuxkBzds4bxhCKRA",
+        "sources": {
+          "apple_podcasts": "iTunes Search API (title + author match)",
+          "spotify": "Spotify search (title + publisher match)"
+        },
+        "discovered_at": "2026-12-22"
+      }
+    },
+    "the hollow road": {
+      "title_aliases": [
+        "The Hollow Road"
+      ],
+      "feed_url": "https://feeds.megaphone.fm/SBP6787626452",
+      "first_seen": "2026-12-20",
+      "first_published": null,
+      "status": "watch",
+      "fit": "mystery box",
+      "hook": "Lo-fi Gothic Americana horror set 15 years after a signal broke the world.",
+      "traction": 2,
+      "band": "obscure",
+      "evidence": [
+        {
+          "title": "Anyone else listening to The Hollow Road?",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1y6pa26/anyone_else_listening_to_the_hollow_road/",
+          "score": 63,
+          "signal": "independent recommendation"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-12-20",
+          "threads": 1,
+          "independent_recs": 2,
+          "rec_upvotes": [
+            63
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": false,
+          "release_regular": null,
+          "professional_review": false
+        },
+        {
+          "date": "2026-12-27",
+          "threads": 1,
+          "independent_recs": 2,
+          "rec_upvotes": [
+            63
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": false,
+          "release_regular": null,
+          "professional_review": false
+        }
+      ],
+      "metadata": {
+        "title": "The Hollow Road",
+        "site": null,
+        "author": "Zachary Golden",
+        "owner": "Zachary Golden",
+        "genre": "Fiction / Science Fiction",
+        "show_type": "episodic",
+        "language": "en",
+        "keywords": "",
+        "image": "https://megaphone-images.spotifycdn.com/podcasts/8e6d45fa-4f18-11f1-b580-63be1936e832/image/98db3b082f67e2dedf6ce9b4f88d1cae.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+        "summary": "In 1979 the world watched in horror as Jet Black Spires transmitted the signal which dissolved the bonds of flesh and civilization alike. Now, fifteen years later, humanity clings to life by the forsaken highways and haunted backroads of an apocalyptic America. The hollow Road is a lo fi horror anthology of Gothic Americana, Recorded entirely on Rotary Telephone, CB radio and mid century microphone. Steeped in CB and AM/FM radio culture, the Hollow Road centers on truckers, travelers and the rotting arteries of civilization that they call home.",
+        "episodes": 2,
+        "bonus_items": 1,
+        "latest_episode": {
+          "title": "The Hollow Road 002 Upstate Ululations",
+          "published": "Fri, 13 Nov 2026 23:32:00 -0000",
+          "type": "full",
+          "season": null,
+          "number": null
+        },
+        "pacing": {
+          "status": "slipping",
+          "cadence": null,
+          "median_gap": 13,
+          "recent_gap": 13,
+          "days_since": 43,
+          "latest_full": "2026-11-13",
+          "signals": []
+        },
+        "patreon": "https://www.patreon.com/ZacharyGolden",
+        "fetched_at": "2026-12-27 07:07 UTC",
+        "cover_local": "covers/the-hollow-road.jpg"
+      },
+      "links": {
+        "apple_podcasts": "https://podcasts.apple.com/us/podcast/the-hollow-road/id6826421896",
+        "spotify": "https://open.spotify.com/show/033ge0rYle8Ouxp28up020",
+        "sources": {
+          "apple_podcasts": "iTunes Search API (feed URL match)",
+          "spotify": "Spotify search (title + publisher match)"
+        },
+        "discovered_at": "2026-12-22"
+      }
+    },
+    "earth again": {
+      "title_aliases": [
+        "Earth Again"
+      ],
+      "feed_url": "https://rss.buzzsprout.com/2630336.rss",
+      "first_seen": "2026-12-20",
+      "first_published": null,
+      "status": "surfaced",
+      "fit": "competence",
+      "hook": "Post-apocalyptic overland journey where survival turns on trade rather than killing.",
+      "traction": 10,
+      "band": "emerging cult favourite",
+      "evidence": [
+        {
+          "title": "Earth Again...I'm obsessed!",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1y9fh8y/earth_againim_obsessed/",
+          "score": 69,
+          "signal": "independent recommendation, trade and survival mechanics discussed"
+        },
+        {
+          "title": "Unknown audio dramas that go hard but didnt get noticed???",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1y74i6l/unknown_audio_dramas_that_go_hard_but_didnt_get/",
+          "score": 2,
+          "signal": "independent recommendation in comments"
+        },
+        {
+          "title": "Looking for new audio dramas",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1ytpl5v/looking_for_new_audio_dramas/",
+          "score": 1,
+          "signal": "independent recommendation in comments"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-12-20",
+          "threads": 1,
+          "independent_recs": 2,
+          "rec_upvotes": [
+            69
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": true,
+          "release_regular": null,
+          "professional_review": false
+        },
+        {
+          "date": "2026-12-27",
+          "threads": 3,
+          "independent_recs": 3,
+          "rec_upvotes": [
+            69,
+            2,
+            1
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": true,
+          "release_regular": null,
+          "professional_review": false
+        }
+      ],
+      "metadata": {
+        "title": "Earth, Again",
+        "site": "https://wildskystudios.com/earthAgain",
+        "author": "Wildsky Studios",
+        "owner": "Wildsky Studios",
+        "genre": "Fiction / Science Fiction / Drama",
+        "show_type": "episodic",
+        "language": "en-us",
+        "keywords": "science fiction audio drama,post-apocalyptic,full-cast audio drama",
+        "image": "https://storage.buzzsprout.com/xnyn4kdaq0xzvxxic49qrj7jy9lm?.jpg",
+        "summary": "Ten years after humanity was forced back to a permanent pre-electric age, sixteen-year-old Liv learns her pacemaker battery is failing. Her father Robert — a former NASA engineer — leads a desperate thousand-mile horseback journey across Montana, Idaho, and Washington to reach a secret military prototype that might save her life. What they find at the end of the road will matter as much to the human race, as it will to Liv.",
+        "episodes": 11,
+        "bonus_items": 0,
+        "latest_episode": {
+          "title": "Bonus - The Gatekeeper's Story",
+          "published": "Mon, 14 Dec 2026 09:00:00 -0800",
+          "type": "full",
+          "season": "1",
+          "number": "11"
+        },
+        "pacing": {
+          "status": "slipping",
+          "cadence": null,
+          "median_gap": 7.0,
+          "recent_gap": 42,
+          "days_since": 12,
+          "latest_full": "2026-12-14",
+          "signals": []
+        },
+        "patreon": null,
+        "fetched_at": "2026-12-27 07:07 UTC",
+        "cover_local": "covers/earth-again.jpg"
+      },
+      "links": {
+        "apple_podcasts": "https://podcasts.apple.com/us/podcast/earth-again/id6799714301",
+        "spotify": "https://open.spotify.com/show/0344gkcfXBNSo847Hk6TLO",
+        "sources": {
+          "apple_podcasts": "iTunes Search API (feed URL match)",
+          "spotify": "Spotify search (title + publisher match)"
+        },
+        "discovered_at": "2026-12-22"
+      }
+    },
+    "the harbingers": {
+      "feed_url": "https://feeds.megaphone.fm/GLSS5897116204",
+      "title_aliases": [
+        "The Harbingers"
+      ],
+      "first_seen": "2026-12-27",
+      "first_published": "2025-08-29",
+      "status": "surfaced",
+      "fit": "both",
+      "hook": "Two anthropologists become the modern world’s first magicians; their power reshapes politics and unleashes catastrophe.",
+      "traction": 13,
+      "band": "strong candidate",
+      "evidence": [
+        {
+          "title": "The Harbingers - Midseason Finale Out Now",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1yn4gyu/the_harbingers_midseason_finale_out_now/",
+          "score": 60,
+          "signal": "creator post 0; independent praise in comments"
+        },
+        {
+          "title": "The Harbingers - Just Finished Mid Season",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1yshi2r/the_harbingers_just_finished_mid_season/",
+          "score": 13,
+          "signal": "independent theory and pacing analysis"
+        },
+        {
+          "title": "The Harbingers - What do you think happened between Amy and Soo-Jin Choi?",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1yufhb3/the_harbingers_what_do_you_think_happened_between/",
+          "score": 9,
+          "signal": "independent character and timeline theory"
+        },
+        {
+          "title": "Looking for new audio dramas",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1ytpl5v/looking_for_new_audio_dramas/",
+          "score": 8,
+          "signal": "independent recommendation in comments"
+        },
+        {
+          "title": "Apple Podcasts listing",
+          "url": "https://podcasts.apple.com/us/podcast/the-harbingers/id1810305657",
+          "score": null,
+          "signal": "258 public ratings, 4.6/5; verified"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-12-27",
+          "threads": 7,
+          "independent_recs": 7,
+          "rec_upvotes": [
+            13,
+            9,
+            8,
+            8,
+            8,
+            5,
+            2
+          ],
+          "public_ratings": 258,
+          "rating_source": "Apple Podcasts",
+          "chart_countries": null,
+          "mechanics_discussion": true,
+          "release_regular": true,
+          "professional_review": false
+        }
+      ],
+      "metadata": {
+        "title": "The Harbingers",
+        "site": "https://art19.com/shows/the-harbingers",
+        "author": "Audacious Machine Creative",
+        "owner": "Audacious Machine Creative",
+        "genre": "Fiction",
+        "show_type": "serial",
+        "language": "en",
+        "keywords": "",
+        "image": "https://megaphone-images.spotifycdn.com/podcasts/62af7336-edae-11f1-87c6-0b925c84fe27/image/c0ce625f1795fc4ed5fec8e190a02e3c.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+        "summary": "Adam Blackwell and Amy Stirling met as graduate students in anthropology, both obsessed with studying the same dead language and long-lost culture. Their relationship was always... complicated. They were bitter rivals, ideological opposites, and even went out on a date once - though they’d really prefer if everyone forgot about that last thing, thank you very much. Then, they became the first two people in thousands of years capable of doing magic. Over the next five years, they became global superstars, both revered and feared. Their powers led to a tragedy unlike any the world had seen before. Now, the world's first two magicians of the modern age must figure out the truth of their power, its consequences, and their relationship with one another before they do more damage to the world. The Harbingers is a new fiction podcast created by Gabriel Urbina, directed and sound designed by Jeffrey Nils Gardner. From Audacious Machine Creative.",
+        "episodes": 24,
+        "bonus_items": 14,
+        "latest_episode": {
+          "title": "Episode 24: Something To Remember Me By",
+          "published": "Thu, 17 Dec 2026 06:00:00 -0000",
+          "type": "full",
+          "season": "2",
+          "number": "8"
+        },
+        "pacing": {
+          "status": "steady",
+          "cadence": null,
+          "median_gap": 14,
+          "recent_gap": 14,
+          "days_since": 10,
+          "latest_full": "2026-12-17",
+          "signals": []
+        },
+        "patreon": "https://www.patreon.com/beyondthedark",
+        "fetched_at": "2026-12-27 07:07 UTC",
+        "cover_local": "covers/the-harbingers.jpg"
+      },
+      "links": {
+        "apple_podcasts": "https://podcasts.apple.com/us/podcast/the-harbingers/id1810305657",
+        "spotify": "https://open.spotify.com/show/0pgG903n8UsGp4ZtlN0VBt",
+        "sources": {
+          "apple_podcasts": "iTunes Search API (feed URL match)",
+          "spotify": "Spotify search (title + publisher match)"
+        },
+        "discovered_at": "2026-12-27"
+      }
+    },
+    "azathoth blues": {
+      "feed_url": "https://feed.podbean.com/azathothblues/feed.xml",
+      "title_aliases": [
+        "Azathoth Blues"
+      ],
+      "first_seen": "2026-12-27",
+      "first_published": "2026-04-29",
+      "status": "surfaced",
+      "fit": "both",
+      "hook": "Three misfit 1970s New York cops investigate a locked-room murder as the cases veer into cosmic horror.",
+      "traction": 5,
+      "band": "emerging",
+      "evidence": [
+        {
+          "title": "Looking for some bone chilling horror podcasts",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1ye6a2g/looking_for_some_bone_chilling_horror_podcasts/",
+          "score": 38,
+          "signal": "independent recommendation with premise, plus two seconding comments"
+        },
+        {
+          "title": "Looking for new audio dramas",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1ytpl5v/looking_for_new_audio_dramas/",
+          "score": 1,
+          "signal": "two independent recommendations in comments"
+        },
+        {
+          "title": "Apple Podcasts listing",
+          "url": "https://podcasts.apple.com/us/podcast/azathoth-blues/id1876347986",
+          "score": null,
+          "signal": "55 public ratings, 4.8/5; verified"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-12-27",
+          "threads": 2,
+          "independent_recs": 5,
+          "rec_upvotes": [
+            38,
+            9,
+            3,
+            1,
+            1
+          ],
+          "public_ratings": 55,
+          "rating_source": "Apple Podcasts",
+          "chart_countries": null,
+          "mechanics_discussion": false,
+          "release_regular": false,
+          "professional_review": false
+        }
+      ],
+      "metadata": {
+        "title": "Azathoth Blues",
+        "site": "http://www.azathothblues.com",
+        "author": "Jonas Kyratzes & Chris Christodoulou",
+        "owner": "Jonas Kyratzes & Chris Christodoulou",
+        "genre": "Fiction",
+        "show_type": "serial",
+        "language": "en",
+        "keywords": "",
+        "image": "https://pbcdn1.podbean.com/imglogo/image-logo/22039452/ABCover.jpg",
+        "summary": "Azathoth Blues is a cosmic horror audio drama created by Jonas Kyratzes (The Talos Principle) and Chris Christodoulou (Risk of Rain), who previously brought you Gospels of the Flood. Something is deeply wrong in the city. Strange murders are being ignored, dangerous new drugs are spreading, corporations are corrupting everything they touch, and the law itself seems to have a price tag. Into this mess step three cops who, against all odds, have stayed honest. Harrison Crane (Joe Lynch) is a war veteran slowly drinking himself into oblivion. Ben Wade (Adam Green) is an idealist desperately trying to stay hopeful. Susan Danton (Kacey Camp) is principled, analytical, and utterly alone. The reward for their integrity is reassignment to the Unified Cold Case Taskforce, an infamous unit buried in a basement office nicknamed the Murder Dungeon and overseen by Captain Donovan (Sean Branney), a legendary hardass no one wants to work for. But nothing is quite as it appears, and what starts as a dead-end assignment turns into something far stranger. Their pursuit of answers will lead them on a journey into paranoia, conspiracy, murder, ritual, and madness. But will finally uncovering the truth save them, or destroy them? www.azathothblues.com",
+        "episodes": 10,
+        "bonus_items": 2,
+        "latest_episode": {
+          "title": "Episode 0: Teaser",
+          "published": "Tue, 10 Feb 2026 14:24:05 -0500",
+          "type": "trailer",
+          "season": "1",
+          "number": null
+        },
+        "pacing": {
+          "status": "lapsed",
+          "cadence": null,
+          "median_gap": 7,
+          "recent_gap": 7,
+          "days_since": 242,
+          "latest_full": "2026-04-29",
+          "signals": [
+            {
+              "kind": "context",
+              "word": "season finale",
+              "quote": "dangerous things become. NOTE: This is the mid-season finale. We will take a short break, and the next episode will air in two weeks."
+            }
+          ]
+        },
+        "patreon": "https://www.patreon.com/kyratzes",
+        "fetched_at": "2026-12-27 07:07 UTC",
+        "cover_local": "covers/azathoth-blues.jpg"
+      },
+      "links": {
+        "apple_podcasts": "https://podcasts.apple.com/us/podcast/azathoth-blues/id1876347986",
+        "spotify": "https://open.spotify.com/show/4wwmpjhZGTy7AnKGZl3ucv",
+        "sources": {
+          "apple_podcasts": "iTunes Search API (feed URL match)",
+          "spotify": "Spotify search (title + publisher match)"
+        },
+        "discovered_at": "2026-12-27"
+      }
+    },
+    "the dark pulse": {
+      "feed_url": "https://rss.libsyn.com/shows/517948/destinations/4444583.xml",
+      "title_aliases": [
+        "The Dark Pulse"
+      ],
+      "first_seen": "2026-12-27",
+      "first_published": "2024-03-13",
+      "status": "watch",
+      "fit": "both",
+      "hook": "A man conscripted into an invading army fights to survive WWI-style trenches while an ancient force blurs life and death.",
+      "traction": 8,
+      "band": "emerging cult favourite",
+      "evidence": [
+        {
+          "title": "The Dark Pulse 🫒",
+          "url": "https://www.reddit.com/r/audiodrama/comments/1ypf331/the_dark_pulse/",
+          "score": 179,
+          "signal": "independent recommendation with detailed premise, discussion of world-building and cast"
+        },
+        {
+          "title": "Apple Podcasts listing",
+          "url": "https://podcasts.apple.com/us/podcast/the-dark-pulse/id1743111642",
+          "score": null,
+          "signal": "feed verified via Apple lookup; biweekly"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-12-27",
+          "threads": 1,
+          "independent_recs": 5,
+          "rec_upvotes": [
+            53,
+            14,
+            5,
+            5,
+            3
+          ],
+          "public_ratings": null,
+          "rating_source": null,
+          "chart_countries": null,
+          "mechanics_discussion": true,
+          "release_regular": true,
+          "professional_review": false
+        }
+      ],
+      "metadata": {
+        "title": "The Dark Pulse",
+        "site": "https://sites.libsyn.com/517948",
+        "author": "Reid Seiter",
+        "owner": "Reid Seiter",
+        "genre": "Fiction / Science Fiction / Drama",
+        "show_type": "episodic",
+        "language": "en",
+        "keywords": "",
+        "image": "https://static.libsyn.com/p/assets/b/e/a/9/bea941f709e3ccffe5bbc093207a2619/00000_Cover_paint_01_v03b_1.jpg",
+        "summary": "An empire invades. A family is torn apart. And a man who has lost everything is forced to fight for the very people who destroyed his world. When the Republic of Kalyko conquers his homeland, Nolan Colter is separated from his wife and young daughter, branded as a conscript, and sent to die on the front lines of a brutal war. Desperate to reunite with his family, Nolan's journey becomes intertwined with a mysterious rebel named Levi, a growing uprising, and an ancient supernatural power that blurs the boundaries between life and death. The Dark Pulse is an epic dark fantasy audio drama exploring love, loss, survival, rebellion, and the terrifying price of power. How far would you go to find your way home?",
+        "episodes": 58,
+        "bonus_items": 0,
+        "latest_episode": {
+          "title": "Chapter 56: A Line in the Mud",
+          "published": "Mon, 14 Dec 2026 22:29:00 +0000",
+          "type": "full",
+          "season": null,
+          "number": null
+        },
+        "pacing": {
+          "status": "steady",
+          "cadence": null,
+          "median_gap": 13,
+          "recent_gap": 14,
+          "days_since": 12,
+          "latest_full": "2026-12-14",
+          "signals": []
+        },
+        "patreon": null,
+        "fetched_at": "2026-12-27 07:07 UTC",
+        "cover_local": "covers/the-dark-pulse.jpg"
+      },
+      "links": {
+        "apple_podcasts": "https://podcasts.apple.com/us/podcast/the-dark-pulse/id1743111642",
+        "spotify": "https://open.spotify.com/show/40fmlP55rF2d23UC6t5dhg",
+        "sources": {
+          "apple_podcasts": "iTunes Search API (feed URL match)",
+          "spotify": "Spotify search (title + publisher match)"
+        },
+        "discovered_at": "2026-12-27"
+      }
+    }
+  }
+}
