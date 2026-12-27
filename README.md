@@ -12,8 +12,13 @@
 ## What you get
 
 - **A listening shelf, not a spreadsheet.** Every show is a card with cover art, discovery rank, status (**Surfaced** / **Watchlist** / **Rediscovered**), traction score, momentum badge, episode count and a one-line reason it's here.
+
+  ![Dashboard: filter rows, status tabs and show cards](assets/screenshot-dashboard.png)
+
 - **Filters that add up.** Genre, Fit and Format are single-line rows you scroll sideways; pick as many pills as you like and every counter recalculates against the rest of your selection.
 - **Live search and sorting**, follow flags kept in your browser, dark and light theme, and a collapsible detail dialog per show: traction breakdown, momentum history, release pacing, the actual discussion threads behind the score, and follow links (Apple Podcasts, Spotify, RSS, Pocket Casts, Feedly, Inoreader…).
+
+  ![Show detail: traction breakdown, momentum history, pacing and evidence threads](assets/screenshot-show-detail.png)
 - **Installable web app.** Add it to your dock or home screen; the service worker keeps the last render available offline on loopback.
 - **Ships with 11 real shows** tracked in December 2026, ready to browse the moment you open it.
 
